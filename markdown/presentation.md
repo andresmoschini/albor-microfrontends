@@ -32,7 +32,7 @@ class: center, middle
 
 A veces inconvenientes grandes, a veces piedritas en el zapato, pero siempre hay cosas para mejorar que nos permitan concentrarnos en entregar valor trabajando más cómoda y eficientemente.
 
-**Consular con los presentes.**
+**Consultar con los presentes.**
 
 ---
 name: why-2
@@ -59,7 +59,7 @@ Las tecnologías obsoletas no solo afectan el ánimo de los programadores sino q
 
 ???
 
-El código actual no es realmente "feo", se llegó ahí por muchas razones luego de muchas personas y muchos de años de trabajo. Pero aún así, el código no encaja con el estilo actual y nos impide utilizar nuevos estilos más limpios. Además, al intentar respetar una coherencia (o minimizar los cambios) sin entender completamente los fundamentos (muchos años, muchas personas), vamos erosionándolo más, por ejemplo utilizando incorrectamente abstracciones existentes y no crear nuevas.
+El código actual no es realmente "feo", se llegó ahí por muchas razones luego de muchas personas y muchos años de trabajo. Pero aún así, el código no encaja con el estilo actual y nos impide utilizar nuevos estilos más limpios. Además, al intentar respetar una coherencia (o minimizar los cambios) sin entender completamente los fundamentos (muchos años, muchas personas), vamos erosionándolo más, por ejemplo utilizando incorrectamente abstracciones existentes y no crear nuevas.
 
 --
 
@@ -83,7 +83,7 @@ Tanto la falta de tests, el acoplamiento, la poca cohesión, falta de abstraccio
 
 ???
 
-Hay un circulo vicioso entre la fragilidad y los problemas que la provocan.
+Hay un círculo vicioso entre la fragilidad y los problemas que la provocan.
 
 --
 
@@ -135,13 +135,13 @@ layout: false
 
 ???
 
-Mencionar ejemplos de posibles aplicaciones. Por ahora: Albor Home y Albor Auth Service MFE, luego podrían haber menues, librería de estilos, webcomponentes, etc.
+Mencionar ejemplos de posibles aplicaciones. Por ahora: Albor Home y Albor Auth Service MFE, luego podrían haber menús, librería de estilos, webcomponentes, etc.
 
 Para ejemplificar el tema de los límites: ahora mismo el micro-frontend de Albor Home tiene 4 sistemas _limítrofes_:
 
 - Albor 2
-  - Configuración a través de objecto global `window`.
-  - HTML de los menues a través del DOM
+  - Configuración a través de objeto global `window`.
+  - HTML de los menús a través del DOM
   - CSS de Albor 2
 - El usuario
   - a través del browser
@@ -189,10 +189,10 @@ Mostrar cómo se puede probar Albor Home localmente con datos dummy.
 Mostrar el Storybook de Albor Home y contar cómo se llegó ahí luego de reemplazar esbuild por vite y refactorizar los componentes para desacoplarlos del backend e incluir los estilos.
 
 Mencionar refactorización de autenticación para ejemplo de compatibilidad hacia adelante y atrás:
-- [Refactorización para aislar módulos de autenticación](https://gybconsulting.visualstudio.com/AgroNET/_git/albor-home/pullrequest/2357)
-- [No inicializar autenticación si falta configuración](https://gybconsulting.visualstudio.com/AgroNET/_git/albor-home/pullrequest/2366)
-- [Albor2 inicializar auth en nuevo módulo en lugar de home](https://gybconsulting.visualstudio.com/AgroNET/_git/AgroNET/pullrequest/2368)
-- [Eliminar código redundante](https://gybconsulting.visualstudio.com/AgroNET/_git/albor-home/pullrequest/2370)
+- Refactorización para aislar módulos de autenticación
+- No inicializar autenticación si falta configuración
+- Albor2 inicializar auth en nuevo módulo en lugar de home
+- Eliminar código redundante
 
 ---
 name: independent-lifetime
@@ -234,7 +234,7 @@ layout: false
 
 - Validación de ortografía (y typos)
 
-- Validación convenciones de commits
+- Validación de convenciones de commits
 
 - Linting
 
@@ -258,7 +258,6 @@ class: center, middle, inverse
 
 Hacemos algún pequeño cambio, hacemos un PR y lo probamos en diferentes entornos.
 
-<!-- TODO: Preparar el cambio de antemano, también el contenido del PR, alguna captura, etc -->
 
 ---
 name: how
@@ -271,13 +270,13 @@ name: hashes-cache
 layout: false
 ## Hashes y Cache
 
-- ¿Que son y para que sirven esos molestos sufijos que se agregan a los nombres de archivos en el builds?
+- ¿Qué son y para qué sirven esos molestos sufijos que se agregan a los nombres de archivos en el build?
 
   Por ejemplo `main.d6c28435.js`
 
 - Problemas publicando los archivos con el mismo nombre
 
-- Proxy <!-- TODO: consultar a Mati cómo se llama el proxy que usamos en AWS -->
+- Proxy
 
 ---
 name: manifest-loader
@@ -286,7 +285,7 @@ layout: false
 
 1. Build genera nombres de archivos con hash
 
-2. Build genera un `asset-manifest-{version}.json` con referencias a eso archivos
+2. Build genera un `asset-manifest-{version}.json` con referencias a esos archivos
 
   Nosotros usamos `asset-manifest-v1.json` para producción y `asset-manifest-main.json` para PA-DEV y PA.
 
@@ -384,7 +383,7 @@ descubrimos al final.
 
 --
 
-* ¿Quien va a poder encontrar un bug en ese PR?
+* ¿Quién va a poder encontrar un bug en ese PR?
 
 --
 
@@ -392,7 +391,7 @@ descubrimos al final.
 
 --
 
-* ¿Como sabemos que no hay huecos? _
+* ¿Cómo sabemos que no hay huecos?
 
 ---
 name: como-pasitos-1
@@ -411,7 +410,7 @@ Pero
 --
 
 * Si algo pasa y tenemos que dar prioridad a otra cosa, es muy probable que se
-pierda el esfuerzo. ¿Que hacemos con esa rueda?
+pierda el esfuerzo. ¿Qué hacemos con esa rueda?
 
 --
 
@@ -420,8 +419,8 @@ descubrimos al final.
 
 --
 
-* Se puede probar cada paso, pero no en contexto, ¿que ocurre si en el análisis
-o diseño olvidamos algo? _
+* Se puede probar cada paso, pero no en contexto, ¿qué ocurre si en el análisis
+o diseño olvidamos algo?
 
 ---
 name: como-pasitos-2
@@ -445,7 +444,7 @@ que el paso final sea el ideal.
 --
 
 * Si algo pasa y tenemos que dar prioridad a otra cosa, es muy probable que
-terminemos con esa camioneta fea. _
+terminemos con esa camioneta fea.
 
 ---
 name: como-pasitos-3
@@ -475,7 +474,7 @@ para hacer más fácil estructuras más complejas.
 
 --
 
-* ¿Tardamos más? _
+* ¿Tardamos más?
 
 ???
 
@@ -523,7 +522,7 @@ operation(value);
 
 ???
 
-¿Cual código es mejor?
+¿Cuál código es mejor?
 
 Supongamos que ya no tiene sentido el segundo caso.
 
@@ -557,7 +556,7 @@ operation(value);
 
 ???
 
-Si queremos que el valor por defecto sea cero, debemos hacerlo explicitamente.
+Si queremos que el valor por defecto sea cero, debemos hacerlo explícitamente.
 
 --
 
@@ -588,7 +587,7 @@ layout: false
 
 ???
 
-Tenemos que estudiar estos pricipios y aplicarlos siempre que podamos, o al
+Tenemos que estudiar estos principios y aplicarlos siempre que podamos, o al
 menos tenerlos en cuenta cuando decidamos romperlos. 
 
 Solo voy a enumerar los principios, no voy a dar un curso sobre ellos, tampoco
@@ -615,7 +614,7 @@ deberíamos modificar solo una clase.
 
 Las entidades abiertas para extensión, pero cerradas para modificación.
 
-Hay momentos en que vale la pena refactorizar e introducir breking changes, pero
+Hay momentos en que vale la pena refactorizar e introducir breaking changes, pero
 por defecto, tenemos que mantener compatibilidad hacia atrás, tanto en API's como
 en objetos.
 
@@ -691,7 +690,7 @@ Integrar a todo el equipo, facilitar la lectura de los PRs, ejemplos de storyboo
 
 > * Cuidado con la falacia de la _Deuda Técnica_. 
 
-La calidad no se puede deber, porque nunca se sabe que cuanto va a ser el _interés_. Si podemos decidir recortar detalles, pero nunca perder el control.
+La calidad no se puede deber, porque nunca se sabe cuánto va a ser el _interés_. Si podemos decidir recortar detalles, pero nunca perder el control.
 
 > * Somos profesionales, entonces: aprendamos, pensemos y decidamos.
 
